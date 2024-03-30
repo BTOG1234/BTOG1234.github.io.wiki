@@ -1,0 +1,1 @@
+* Changed the appearance of the Main Menu.
